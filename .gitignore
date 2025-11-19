@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Instructions directory
+instructions/
+
+# Test scripts
+test_scripts/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Output cache
+output/mplcache/
+output/mplconfig/
+
+# Data (optional - uncomment if you don't want to track data files)
+# data/
+# data_work/
+
+# Logs
+*.log
+output/logs/
+

@@ -1,0 +1,21 @@
+Basic Data Overview
+============================================================
+
+Data source: timeseries_world.parquet
+Observations: 60
+Years covered: 1960 - 2019
+Variables analyzed: lnrgdppc_world, dlnrgdppc_world
+
+Recent observations (last 10 rows):
+      lnrgdppc_world  dlnrgdppc_world
+year                                 
+2010          9.6586           0.0378
+2011          9.6859           0.0272
+2012          9.7037           0.0178
+2013          9.7235           0.0198
+2014          9.7457           0.0222
+2015          9.7673           0.0216
+2016          9.7880           0.0207
+2017          9.8142           0.0262
+2018          9.8395           0.0253
+2019          9.8583           0.0188
